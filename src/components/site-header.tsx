@@ -1,7 +1,7 @@
 "use client";
 
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
-import { Anchor, Button, Flex, Grid, Layout, Typography } from "antd";
+import { Anchor, Button, Flex, Layout, Typography } from "antd";
 import Image from "next/image";
 import { useThemeMode } from "@/components/providers";
 
@@ -15,8 +15,6 @@ const sections = [
 
 export const SiteHeader = () => {
     const { mode, toggle } = useThemeMode();
-    // На телефоне меню разделов скрыто — остаётся только переключатель темы
-    const mobile = Grid.useBreakpoint().md === false;
     return (
     <Layout.Header style={{ borderBottom: "1px solid var(--lfc-border)", position: "sticky", top: 0, zIndex: 20, height: HEADER_HEIGHT, lineHeight: "normal", background: "var(--lfc-surface)" }}>
         {/* Отступы задаёт обёртка: у antd Flex свои стили перебивают padding класса */}
@@ -34,7 +32,7 @@ export const SiteHeader = () => {
                 </Flex>
             </a>
             <Flex align="center" gap={16} style={{ minWidth: 0 }}>
-                {!mobile && <Anchor direction="horizontal" targetOffset={HEADER_HEIGHT + 16} items={sections} style={{ flex: "0 1 auto", minWidth: 0 }} />}
+                <Anchor direction="horizontal" targetOffset={HEADER_HEIGHT + 16} items={sections} style={{ flex: "0 1 auto", minWidth: 0 }} />
                 <Button
                     variant="outlined"
                     shape="circle"
