@@ -141,9 +141,9 @@ export const MatchesTable = ({ rows, showSeason = true, step = 20, extraColumn }
                           <Typography.Text strong style={{ fontSize: 14 }}>
                               {m.opponent}
                           </Typography.Text>
-                          <div>
-                              <Typography.Text type="secondary" style={{ fontSize: 12 }}>
-                                  {shortDate(m.date)} · {m.season}
+                          <div style={{ minWidth: 0 }}>
+                              <Typography.Text type="secondary" ellipsis style={{ fontSize: 12, display: "block" }}>
+                                  {[shortDate(m.date), m.season, m.competition].filter(Boolean).join(" · ")}
                               </Typography.Text>
                           </div>
                           <a href={m.protocolUrl ?? m.url} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600, fontSize: 14, color: "var(--lfc-text)" }}>
@@ -165,13 +165,10 @@ export const MatchesTable = ({ rows, showSeason = true, step = 20, extraColumn }
                           <Typography.Text strong style={{ fontSize: 14 }}>
                               {m.opponent}
                           </Typography.Text>
-                          {showSeason && (
-                              <div>
-                                  <Typography.Text type="secondary" style={{ fontSize: 12 }}>
-                                      {m.season}
-                                  </Typography.Text>
-                              </div>
-                          )}
+                          {/* Турнир и сезон — серой строкой; длинное название обрезается многоточием */}
+                          <Typography.Text type="secondary" ellipsis style={{ fontSize: 12, display: "block" }}>
+                              {[m.competition, showSeason ? m.season : null].filter(Boolean).join(" · ")}
+                          </Typography.Text>
                       </div>
                   ),
               },
