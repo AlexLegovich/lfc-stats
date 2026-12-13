@@ -23,10 +23,10 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
     return (
-        <html lang="ru" className={inter.variable} suppressHydrationWarning>
+        <html lang="ru" className={inter.variable} data-theme="dark" suppressHydrationWarning>
             <head>
-                {/* Тема до первой отрисовки, чтобы не мигало: сохранённый выбор, иначе светлая */}
-                <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("lfc-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}` }} />
+                {/* Тема до первой отрисовки, чтобы не мигало: по умолчанию тёмная, светлая — если её выбрали раньше */}
+                <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("lfc-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}` }} />
             </head>
             <body>
                 <AntdRegistry>

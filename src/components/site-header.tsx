@@ -33,11 +33,12 @@ export const SiteHeader = () => {
                     </Typography.Text>
                 </Flex>
             </a>
-            <Flex align="center" gap={4} style={{ minWidth: 0 }}>
+            <Flex align="center" gap={16} style={{ minWidth: 0 }}>
                 {!mobile && <Anchor direction="horizontal" targetOffset={HEADER_HEIGHT + 16} items={sections} style={{ flex: "0 1 auto", minWidth: 0 }} />}
                 <Button
-                    type="text"
+                    variant="outlined"
                     shape="circle"
+                    style={{ flexShrink: 0 }}
                     onClick={toggle}
                     icon={mode === "dark" ? <SunOutlined /> : <MoonOutlined />}
                     aria-label={mode === "dark" ? "Светлая тема" : "Тёмная тема"}

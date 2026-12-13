@@ -83,11 +83,12 @@ const tokens = (mode: ThemeMode) =>
           };
 
 export const Providers = ({ children }: { children: ReactNode }) => {
-    const [mode, setMode] = useState<ThemeMode>("light");
+    // По умолчанию тёмная тема
+    const [mode, setMode] = useState<ThemeMode>("dark");
 
     // Тема ставится до отрисовки скриптом в layout.tsx (data-theme на <html>); здесь её подхватываем
     useEffect(() => {
-        if (document.documentElement.dataset.theme === "dark") setMode("dark");
+        if (document.documentElement.dataset.theme === "light") setMode("light");
     }, []);
 
     const toggle = useCallback(() => {
