@@ -126,7 +126,8 @@ export const Providers = ({ children }: { children: ReactNode }) => {
                         Layout: { headerBg: dark ? "#161a23" : "#ffffff", headerPadding: 0, headerHeight: 72 },
                         Collapse: { headerBg: dark ? "#161a23" : "#ffffff", contentBg: dark ? "#12161e" : "#fafbfc" },
                         Statistic: { contentFontSize: 16, titleFontSize: 14 },
-                        Table: { headerBg: dark ? "#1c212c" : "#f7f8fa" },
+                        // Таблицы стоят внутри карточек и аккордеона — скругление шапки там лишнее
+                        Table: { headerBg: dark ? "#1c212c" : "#f7f8fa", headerBorderRadius: 0 },
                     },
                 }}
             >

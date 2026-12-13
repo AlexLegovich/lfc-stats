@@ -68,14 +68,19 @@ export const MatchesSection = () => {
             {season ? (
                 <Card
                     title={
-                        <Flex align="center" gap={12} wrap>
+                        <Flex vertical gap={4}>
                             <span>
                                 {filter.season} · {sportLabel(filter.sport!)}
                             </span>
                             <SeasonStats s={s} />
                         </Flex>
                     }
-                    styles={{ body: { padding: 0 } }}
+                    styles={{
+                        header: { paddingBlock: 12 },
+                        title: { whiteSpace: "normal", overflow: "visible" },
+                        body: { padding: 0 },
+                    }}
+                    style={{ overflow: "hidden" }}
                 >
                     <MatchesTable rows={seasonRows} showSeason={false} step={false} />
                 </Card>

@@ -129,6 +129,13 @@ h4 {
   font-weight: 600;
 }
 
+/* Select: 16px, чтобы iOS не зумил страницу при тапе */
+.ant-select,
+.ant-select input,
+.ant-select-dropdown .ant-select-item {
+  font-size: 16px !important;
+}
+
 .lfc-footer {
   color: var(--lfc-text-2);
 }
