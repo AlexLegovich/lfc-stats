@@ -9,6 +9,7 @@ export const HEADER_HEIGHT = 72;
 
 const sections = [
     { key: "matches", href: "#matches", title: "Матчи" },
+    { key: "standings", href: "#standings", title: "Таблицы" },
     { key: "form", href: "#form", title: "Форма" },
     { key: "scorers", href: "#scorers", title: "Бомбардиры" },
 ];

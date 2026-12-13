@@ -139,3 +139,8 @@ h4 {
 .lfc-footer {
   color: var(--lfc-text-2);
 }
+
+/* Строка L.F.C. в турнирной таблице */
+.lfc-standing-me > td {
+  background: rgba(90, 122, 250, 0.12) !important;
+}

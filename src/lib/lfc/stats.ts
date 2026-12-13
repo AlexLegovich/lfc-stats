@@ -1,12 +1,17 @@
 // Готовые функции для подсчёта статистики. Работают и в React, и в Next.js.
-import type { Match, Player, Appearance, Sport } from "@/lib/lfc/types";
+import type { Match, Player, Appearance, Sport, Standing } from "@/lib/lfc/types";
 import matchesJson from "@/data/matches.json";
 import playersJson from "@/data/players.json";
 import appearancesJson from "@/data/appearances.json";
+import standingsJson from "@/data/standings.json";
 
 export const matches = matchesJson as Match[];
 export const players = playersJson as Player[];
 export const appearances = appearancesJson as Appearance[];
+/** Турнирные таблицы, от новых сезонов к старым */
+export const standings = standingsJson as Standing[];
+
+export const isLfcTeam = (team: string) => /^L\.?\s?F\.?\s?C\.?$/i.test(team.trim());
 
 const playerById = new Map(players.map((p) => [p.id, p]));
 const matchById = new Map(matches.map((m) => [m.id, m]));

@@ -37,3 +37,29 @@ export interface Appearance {
   assists: number;
   source: "protocol" | "site";
 }
+
+/** Строка турнирной таблицы. У таблиц IAFA «по этапам» вместо И/В/Н/П — очки за этапы (stages). */
+export interface StandingRow {
+  pos: number;
+  team: string;
+  p?: number;
+  w?: number;
+  d?: number;
+  l?: number;
+  gf?: number;
+  ga?: number;
+  stages?: number[];
+  pts: number;
+}
+
+export interface Standing {
+  id: string;
+  sport: Sport;
+  season: string;
+  competition: string;   // "Grandliiga 2B", "IAFA · Winter Season 7", ...
+  source: string;        // "minijalgpall.ee", "sem.ee (архив)", "iafa.eu (архив)"
+  url: string | null;
+  note?: string;         // «Сезон прерван» и т. п.
+  lfcPos: number | null;
+  rows: StandingRow[];
+}
