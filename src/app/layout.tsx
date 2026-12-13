@@ -11,9 +11,20 @@ const inter = Inter({
     variable: "--font-inter",
 });
 
+// Адрес сайта для превью ссылок: картинке нужен абсолютный URL.
+// Свой домен — в NEXT_PUBLIC_SITE_URL; на Vercel без него берётся продакшен-адрес проекта.
+const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+
+const description = "Все результаты, форма по сезонам и бомбардиры команды L.F.C. в футзале и мини-футболе.";
+
 export const metadata: Metadata = {
+    metadataBase: new URL(siteUrl),
     title: { default: "L.F.C. — статистика", template: "%s · L.F.C." },
-    description: "Все результаты, форма по сезонам и бомбардиры команды L.F.C. в футзале и мини-футболе.",
+    description,
+    openGraph: { type: "website", locale: "ru_RU", siteName: "L.F.C.", title: "L.F.C. — статистика", description },
+    twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
