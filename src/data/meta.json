@@ -1,0 +1,19 @@
+{
+ "team": "L.F.C.",
+ "teamId": 732,
+ "source": "https://www.minijalgpall.ee/team/lfc/",
+ "generatedAt": "2026-12-12",
+ "matches": 436,
+ "played": 426,
+ "matchesWithPlayerData": 192,
+ "players": 52,
+ "appearances": 1722,
+ "notes": [
+  "goalsFor/goalsAgainst are from L.F.C. perspective",
+  "technical=true: result awarded (score X on site), goals are null",
+  "sum of player goals may be 1 lower than goalsFor (opponent own goals)",
+  "match 13854 protocol link points to another game and was ignored",
+  "7 matches of 2026/27 could not be fetched for lineups (site 504)",
+  "source sem.ee: matches with id >= 900000 restored from the web.archive.org copy of sem.ee (old league site); url points to the archived page"
+ ]
+}

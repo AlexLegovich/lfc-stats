@@ -1,0 +1,268 @@
+[
+ {
+  "id": "aleksandr-grosev",
+  "name": "Aleksandr Grošev",
+  "aliases": []
+ },
+ {
+  "id": "aleksandr-gussev",
+  "name": "Aleksandr Gussev",
+  "aliases": []
+ },
+ {
+  "id": "aleksandr-levin",
+  "name": "Aleksandr Levin",
+  "aliases": []
+ },
+ {
+  "id": "aleksei-grigorenko",
+  "name": "Aleksei Grigorenko",
+  "aliases": []
+ },
+ {
+  "id": "aleksei-rozenberg",
+  "name": "Aleksei Rozenberg",
+  "aliases": []
+ },
+ {
+  "id": "andrei-adissov",
+  "name": "Andrei Adissov",
+  "aliases": []
+ },
+ {
+  "id": "andrei-kasuba",
+  "name": "Andrei Kašuba",
+  "aliases": []
+ },
+ {
+  "id": "andres-jarosevits",
+  "name": "Andres Jaroševitš",
+  "aliases": []
+ },
+ {
+  "id": "anton-agoshkov",
+  "name": "Anton Agoshkov",
+  "aliases": []
+ },
+ {
+  "id": "anton-pastuhhov",
+  "name": "Anton Pastuhhov",
+  "aliases": []
+ },
+ {
+  "id": "artjom-kudaskin",
+  "name": "Artjom Kudaškin",
+  "aliases": []
+ },
+ {
+  "id": "artjom-tsernikov",
+  "name": "Artjom Tšernikov",
+  "aliases": []
+ },
+ {
+  "id": "artur-mishin",
+  "name": "Artur Mishin",
+  "aliases": []
+ },
+ {
+  "id": "denis-pervushin",
+  "name": "Denis Pervushin",
+  "aliases": []
+ },
+ {
+  "id": "dmitri-allikas",
+  "name": "Dmitri Allikas",
+  "aliases": []
+ },
+ {
+  "id": "dmitri-osmjorkin",
+  "name": "Dmitri Osmjorkin",
+  "aliases": []
+ },
+ {
+  "id": "dmitri-semjonov",
+  "name": "Dmitri Semjonov",
+  "aliases": []
+ },
+ {
+  "id": "dmitri-timofejev",
+  "name": "Dmitri Timofejev",
+  "aliases": []
+ },
+ {
+  "id": "eduard-jarosevits",
+  "name": "Eduard Jaroševitš",
+  "aliases": []
+ },
+ {
+  "id": "filipp-obolonin",
+  "name": "Filipp Obolonin",
+  "aliases": []
+ },
+ {
+  "id": "igor-svetsov",
+  "name": "Igor Švetšov",
+  "aliases": [
+   "Igor Švetsov"
+  ]
+ },
+ {
+  "id": "ilja-nukka",
+  "name": "Ilja Nukka",
+  "aliases": []
+ },
+ {
+  "id": "ivan-orehhovski",
+  "name": "Ivan Orehhovski",
+  "aliases": []
+ },
+ {
+  "id": "jevgeni-fadejev",
+  "name": "Jevgeni Fadejev",
+  "aliases": []
+ },
+ {
+  "id": "juri-gaidarenko",
+  "name": "Juri Gaidarenko",
+  "aliases": []
+ },
+ {
+  "id": "kirill-andreev",
+  "name": "Kirill Andreev",
+  "aliases": []
+ },
+ {
+  "id": "konstantin-tjutjazov",
+  "name": "Konstantin Tjutjazov",
+  "aliases": []
+ },
+ {
+  "id": "maigen-lang",
+  "name": "Maigen Lang",
+  "aliases": []
+ },
+ {
+  "id": "maksim-babjak",
+  "name": "Maksim Babjak",
+  "aliases": []
+ },
+ {
+  "id": "maksim-ramazanov",
+  "name": "Maksim Ramazanov",
+  "aliases": []
+ },
+ {
+  "id": "marko-ostnik",
+  "name": "Marko Ostnik",
+  "aliases": []
+ },
+ {
+  "id": "mikhail-andreev",
+  "name": "Mikhail Andreev",
+  "aliases": [
+   "Mihhail Andrejev"
+  ]
+ },
+ {
+  "id": "mikhail-vinogradov",
+  "name": "Mikhail Vinogradov",
+  "aliases": []
+ },
+ {
+  "id": "nikolai-pulkkinen",
+  "name": "Nikolai Pulkkinen",
+  "aliases": []
+ },
+ {
+  "id": "nizami-alijev",
+  "name": "Nizami Alijev",
+  "aliases": []
+ },
+ {
+  "id": "oleg-vastsenko",
+  "name": "Oleg Vaštšenko",
+  "aliases": []
+ },
+ {
+  "id": "oleksandr-brazhnyk",
+  "name": "Oleksandr Brazhnyk",
+  "aliases": [
+   "Aleksandr Bražhnik"
+  ]
+ },
+ {
+  "id": "pavel-hartsuk",
+  "name": "Pavel Hartšuk",
+  "aliases": []
+ },
+ {
+  "id": "pavel-jakubov",
+  "name": "Pavel Jakubov",
+  "aliases": []
+ },
+ {
+  "id": "pavel-malyshev",
+  "name": "Pavel Malyshev",
+  "aliases": []
+ },
+ {
+  "id": "roman-gussev",
+  "name": "Roman Gussev",
+  "aliases": []
+ },
+ {
+  "id": "roman-laidinen",
+  "name": "Roman Laidinen",
+  "aliases": []
+ },
+ {
+  "id": "ruslan-babakin",
+  "name": "Ruslan Babakin",
+  "aliases": []
+ },
+ {
+  "id": "ruslan-kopotov",
+  "name": "Ruslan Kopõtov",
+  "aliases": []
+ },
+ {
+  "id": "ruslan-makuhhin",
+  "name": "Ruslan Makuhhin",
+  "aliases": []
+ },
+ {
+  "id": "sergei-lefanov",
+  "name": "Sergei Lefanov",
+  "aliases": []
+ },
+ {
+  "id": "stanislav-gruzdov",
+  "name": "Stanislav Gruzdov",
+  "aliases": []
+ },
+ {
+  "id": "stanislav-kolodub",
+  "name": "Stanislav Kolodub",
+  "aliases": []
+ },
+ {
+  "id": "vadim-talama",
+  "name": "Vadim Talama",
+  "aliases": []
+ },
+ {
+  "id": "viktor-tkatsenko",
+  "name": "Viktor Tkatšenko",
+  "aliases": []
+ },
+ {
+  "id": "vitali-zinkovski",
+  "name": "Vitali Žinkovski",
+  "aliases": []
+ },
+ {
+  "id": "vladimir-maslov",
+  "name": "Vladimir Maslov",
+  "aliases": []
+ }
+]

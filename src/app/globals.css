@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+/* Цвета светлой и тёмной темы. Тема — атрибут data-theme на <html>. */
+:root {
+  color-scheme: light;
+  --lfc-bg: #eef0f4;
+  --lfc-surface: #ffffff;
+  --lfc-border: #e5e7eb;
+  --lfc-text: #111111;
+  --lfc-text-2: #4b5563;
+  --lfc-track: #e5e7eb;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --lfc-bg: #0c0f15;
+  --lfc-surface: #161a23;
+  --lfc-border: #232937;
+  --lfc-text: #f3f4f6;
+  --lfc-text-2: #aab2bf;
+  --lfc-track: #2a3140;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--lfc-bg);
+  color: var(--lfc-text);
+}
+
+body {
+  font-family: var(--font-inter), -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+.lfc-container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+@media (min-width: 768px) {
+  .lfc-container {
+    padding: 0 32px;
+  }
+}
+
+.lfc-hide-mobile {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .lfc-hide-mobile {
+    display: block;
+  }
+}
+
+.lfc-wdl {
+  display: flex;
+  height: 8px;
+  width: 100%;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--lfc-track);
+}
+
+@media (max-width: 480px) {
+  .ant-anchor-wrapper-horizontal .ant-anchor-link {
+    padding-inline: 6px !important;
+  }
+  .ant-anchor-wrapper-horizontal .ant-anchor-link:first-of-type {
+    padding-inline-start: 0 !important;
+  }
+}
+
+/* Телефон: меньше внутренних отступов, чтобы таблицы помещались без скролла */
+@media (max-width: 767px) {
+  .lfc-container {
+    padding-inline: 12px;
+  }
+  .ant-collapse-large > .ant-collapse-item > .ant-collapse-panel > .ant-collapse-body,
+  .ant-collapse-large > .ant-collapse-item > .ant-collapse-content > .ant-collapse-content-box {
+    padding: 8px 0 !important;
+  }
+  .ant-table-small .ant-table-thead > tr > th,
+  .ant-table-small .ant-table-tbody > tr > td,
+  .ant-table-middle .ant-table-thead > tr > th,
+  .ant-table-middle .ant-table-tbody > tr > td {
+    padding: 8px 6px !important;
+  }
+  .ant-drawer-body {
+    padding: 12px !important;
+  }
+}
+
+/* Все ссылки в контенте подчёркнуты: счёт (протокол или страница матча) и имена игроков */
+main a,
+footer a,
+.ant-drawer a,
+main .ant-btn-link,
+.ant-drawer .ant-btn-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+main a:hover,
+.ant-drawer a:hover,
+main .ant-btn-link:hover,
+.ant-drawer .ant-btn-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Максимальная насыщенность шрифта — 600 */
+b,
+strong,
+th,
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 600;
+}
+
+.lfc-footer {
+  color: var(--lfc-text-2);
+}

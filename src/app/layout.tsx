@@ -1,0 +1,46 @@
+import { AntdRegistry } from "@ant-design/nextjs-registry";
+import type { Metadata, Viewport } from "next";
+import { Inter } from "next/font/google";
+import { Providers } from "@/components/providers";
+import { SiteHeader } from "@/components/site-header";
+import "./globals.css";
+
+const inter = Inter({
+    subsets: ["latin", "cyrillic"],
+    display: "swap",
+    variable: "--font-inter",
+});
+
+export const metadata: Metadata = {
+    title: { default: "L.F.C. — статистика", template: "%s · L.F.C." },
+    description: "Все результаты, форма по сезонам и бомбардиры команды L.F.C. в футзале и мини-футболе.",
+};
+
+export const viewport: Viewport = {
+    themeColor: "#5a7afa",
+    colorScheme: "light dark",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+    return (
+        <html lang="ru" className={inter.variable} suppressHydrationWarning>
+            <head>
+                {/* Тема до первой отрисовки, чтобы не мигало: сохранённый выбор, иначе светлая */}
+                <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("lfc-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}` }} />
+            </head>
+            <body>
+                <AntdRegistry>
+                    <Providers>
+                        <SiteHeader />
+                        <main className="lfc-container" style={{ display: "flex", flexDirection: "column", gap: 24, paddingTop: 32, paddingBottom: 32 }}>
+                            {children}
+                        </main>
+                        <footer className="lfc-container lfc-footer" style={{ paddingBottom: 40, fontSize: 14 }}>
+                            Данные: minijalgpall.ee и протоколы матчей, выгрузка 12.12.2026.
+                        </footer>
+                    </Providers>
+                </AntdRegistry>
+            </body>
+        </html>
+    );
+}
