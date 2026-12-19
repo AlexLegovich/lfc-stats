@@ -14494,15 +14494,15 @@
   "competitionId": "grandliiga-2b",
   "isHome": true,
   "opponent": "FC Drakon",
-  "goalsFor": null,
-  "goalsAgainst": null,
+  "goalsFor": 0,
+  "goalsAgainst": 1,
   "penaltiesFor": null,
   "penaltiesAgainst": null,
-  "result": null,
+  "result": "L",
   "technical": false,
-  "status": "scheduled",
+  "status": "played",
   "url": "https://www.minijalgpall.ee/match/17276/",
-  "protocolUrl": null,
-  "hasPlayerData": false
+  "protocolUrl": "https://docs.google.com/spreadsheets/d/19Xfj_JnUqtlm9Yyf-0Qad-G1-_lTQFJahpIzYE8sdfE/edit",
+  "hasPlayerData": true
  }
 ]

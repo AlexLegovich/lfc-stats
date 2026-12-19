@@ -26773,5 +26773,47 @@
   "goals": 1,
   "assists": 0,
   "source": "site"
+ },
+ {
+  "matchId": 17276,
+  "playerId": "stanislav-gruzdov",
+  "goals": 0,
+  "assists": 0,
+  "source": "protocol"
+ },
+ {
+  "matchId": 17276,
+  "playerId": "oleg-vastsenko",
+  "goals": 0,
+  "assists": 0,
+  "source": "protocol"
+ },
+ {
+  "matchId": 17276,
+  "playerId": "aleksandr-gussev",
+  "goals": 0,
+  "assists": 0,
+  "source": "protocol"
+ },
+ {
+  "matchId": 17276,
+  "playerId": "aleksei-rozenberg",
+  "goals": 0,
+  "assists": 0,
+  "source": "protocol"
+ },
+ {
+  "matchId": 17276,
+  "playerId": "mikhail-andreev",
+  "goals": 0,
+  "assists": 0,
+  "source": "protocol"
+ },
+ {
+  "matchId": 17276,
+  "playerId": "andrei-adissov",
+  "goals": 0,
+  "assists": 0,
+  "source": "protocol"
  }
 ]
