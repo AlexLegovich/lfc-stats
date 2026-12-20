@@ -14504,5 +14504,25 @@
   "url": "https://www.minijalgpall.ee/match/17276/",
   "protocolUrl": "https://docs.google.com/spreadsheets/d/19Xfj_JnUqtlm9Yyf-0Qad-G1-_lTQFJahpIzYE8sdfE/edit",
   "hasPlayerData": true
+ },
+ {
+  "id": 554,
+  "date": "2027-01-02",
+  "season": "2026/27",
+  "sport": "futsal",
+  "competition": "Grandliiga 2B",
+  "competitionId": "grandliiga-2b",
+  "isHome": true,
+  "opponent": "FC Al Cota III",
+  "goalsFor": null,
+  "goalsAgainst": null,
+  "penaltiesFor": null,
+  "penaltiesAgainst": null,
+  "result": null,
+  "technical": false,
+  "status": "scheduled",
+  "url": "https://www.minijalgpall.ee/match/554/",
+  "protocolUrl": null,
+  "hasPlayerData": false
  }
 ]
